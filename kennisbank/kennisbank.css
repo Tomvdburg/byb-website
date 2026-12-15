@@ -146,6 +146,12 @@
   .faq summary { cursor: pointer; padding: 14px 18px; font-weight: 600; }
   .faq details > div { padding: 0 18px 16px; color: var(--ink-2); font-size: 15.5px; display: grid; gap: 8px; }
 
+  /* ---------- Downloads (Achtergronddocumenten) ---------- */
+  .docs { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .docs li:not(.todo-text) { background: var(--paper); border: 1px solid var(--line); border-radius: 6px; padding: 14px 18px; display: grid; gap: 2px; }
+  .docs a { font-weight: 600; }
+  .docs span { font-size: 14px; color: var(--muted); }
+
   /* ---------- Footer ---------- */
   footer { background: var(--paper); border-top: 1px solid var(--line); padding-block: 32px 40px; }
   .foot { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; font-size: 15px; }
