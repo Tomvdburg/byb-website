@@ -72,11 +72,25 @@
     .kb-tile .logos span { font-size: 20px; line-height: 1; color: #5f6f79; }
     .kb-docs { list-style: none; display: grid; gap: 8px; max-width: 720px; }
     .kb-docs li { background: var(--bg-card); border: 1px solid var(--border); border-radius: 6px; padding: 14px 18px; font-weight: 600; color: var(--text-h); }
+    .kb-docs li { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .kb-lang { display: flex; gap: 8px; }
+    .kb-lang a { font-size: 13px; font-weight: 700; letter-spacing: .5px; padding: 6px 12px; border-radius: 6px; background: var(--accent-bg); color: var(--accent); border: 1px solid var(--accent-border); }
+    .kb-lang a:hover, .kb-lang a:focus-visible { background: var(--accent); color: #fff; }
     @media (max-width: 900px) { .kb-tiles { grid-template-columns: 1fr; } }
   </style>
   <ul class="kb-docs">
-    <li>Starten met RP3 en Beat Your Best</li>
-    <li>Trainen met RP3 en Beat Your Best</li>
+    <li>
+      <span>Starten met RP3 en Beat Your Best</span>
+      <span class="kb-lang"><a href="documenten/starten-met-rp3-en-beat-your-best.pdf" target="_blank" rel="noopener">NL</a></span>
+    </li>
+    <li>
+      <span>Trainen met RP3 en Beat Your Best</span>
+      <span class="kb-lang"><a href="documenten/trainen-met-rp3-en-beat-your-best.pdf" target="_blank" rel="noopener">NL</a><a href="documenten/training-with-rp3-and-beat-your-best.pdf" target="_blank" rel="noopener">EN</a></span>
+    </li>
+    <li>
+      <span>Bijlage: Steady State rapport in beeld</span>
+      <span class="kb-lang"><a href="documenten/bijlage-steady-state-rapport-in-beeld.pdf" target="_blank" rel="noopener">NL</a><a href="documenten/appendix-steady-state-report-in-pictures.pdf" target="_blank" rel="noopener">EN</a></span>
+    </li>
   </ul>
 </section>
 
