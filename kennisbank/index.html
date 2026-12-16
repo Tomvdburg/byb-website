@@ -58,12 +58,35 @@
 </div>
 
 <section class="section">
-  <!-- Same logo pair as the top of the RP3 page; white box keeps both logos readable in dark mode -->
-  <a href="../rp3.html" aria-label="RP3 × Beat Your Best" style="display:inline-flex;align-items:center;gap:18px;background:#fff;border:1px solid var(--border);border-radius:8px;padding:18px 24px">
-    <img src="../assets/rp3/rp3-logo.png" alt="RP3 Rowing" style="height:44px;width:auto">
-    <span aria-hidden="true" style="font-size:28px;color:#5f6f79">×</span>
-    <img src="../assets/rp3/byb-logo.png" alt="Beat Your Best" style="height:44px;width:auto">
-  </a>
+  <!-- Tiles: white card with a coloured top edge (same look as the earlier draft) -->
+  <style>
+    .kb-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .kb-tile { background: var(--bg-card); border: 1px solid var(--border); border-top: 5px solid var(--accent); border-radius: 6px; padding: 20px; display: grid; gap: 10px; align-content: start; color: var(--text-h); text-decoration: none; }
+    a.kb-tile:hover, a.kb-tile:focus-visible { border-color: var(--accent); }
+    .kb-tile .sec-pill { justify-self: start; margin-bottom: 0; }
+    .kb-tile h3 { font-size: 21px; font-weight: 700; letter-spacing: -.3px; line-height: 1.2; color: var(--text-h); }
+    .kb-tile .logos { display: flex; align-items: center; gap: 14px; background: #fff; border-radius: 4px; padding: 10px 12px; }
+    .kb-tile .logos img { height: 36px; width: auto; }
+    .kb-tile .logos span { font-size: 24px; color: #5f6f79; }
+    @media (max-width: 900px) { .kb-tiles { grid-template-columns: 1fr; } }
+  </style>
+  <div class="kb-tiles">
+    <a class="kb-tile" href="../rp3.html" aria-label="RP3 × Beat Your Best">
+      <div class="logos">
+        <img src="../assets/rp3/rp3-logo.png" alt="RP3 Rowing">
+        <span aria-hidden="true">×</span>
+        <img src="../assets/rp3/byb-logo.png" alt="Beat Your Best">
+      </div>
+    </a>
+    <div class="kb-tile">
+      <div class="sec-pill">Instructie</div>
+      <h3>Starten met RP3 en Beat Your Best</h3>
+    </div>
+    <div class="kb-tile">
+      <div class="sec-pill">Instructie</div>
+      <h3>Trainen met RP3 en Beat Your Best</h3>
+    </div>
+  </div>
 </section>
 
 <footer class="footer">
