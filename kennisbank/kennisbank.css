@@ -1,50 +1,36 @@
 /* Shared stylesheet for all knowledge-base pages (kennisbank/) */
-  /* Same tokens and type as the RP3 partner page (rp3.html), single light theme */
-  :root {
-    color-scheme: light;
-    --ground: #f4f7f6;
-    --paper: #ffffff;
-    --ink: #0f1f2b;
-    --ink-2: #3d4d58;
-    --muted: #5f6f79;
-    --line: #dbe3e4;
-    --rp3: #1fb8dd;
-    --rp3-deep: #0a7e9c;
-    --byb: #9acb24;
-    --byb-deep: #5c8a00;
-    --byb-blue: #1d6fc2;
+  /* Knowledge-base tokens mapped onto the website's own colours (style.css),
+     so light and dark mode follow the site's toggle */
+  body.kb-page {
+    --ground: var(--bg);
+    --paper: var(--bg-card);
+    --ink: var(--text-h);
+    --ink-2: var(--text-body);
+    --muted: var(--text-muted);
+    --line: var(--border);
+    --rp3: var(--accent-lt);
+    --rp3-deep: var(--accent);
+    --byb: var(--accent-lt);
+    --byb-deep: var(--accent);
+    --byb-blue: var(--accent);
     --coach: #6b4fbb;
-    --night: #0f1f2b;
-    --night-2: #1a2e3c;
-    --display: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
-    --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
-    --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+    --night: #0d2420;
+    --night-2: #12302a;
+    --display: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --mono: ui-monospace, Consolas, monospace;
   }
-  *, *::before, *::after { box-sizing: border-box; }
-  html { scroll-behavior: smooth; scroll-padding-top: 16px; }
-  body { margin: 0; background: var(--ground); color: var(--ink); font: 400 16px/1.6 var(--body); -webkit-font-smoothing: antialiased; }
   .wrap { max-width: 1180px; margin: 0 auto; padding-inline: 20px; }
   img { max-width: 100%; height: auto; display: block; }
-  h1, h2, h3, h4 { font-family: var(--display); text-wrap: balance; margin: 0; line-height: 1.05; }
-  h2 { font-size: clamp(32px, 4.4vw, 46px); font-weight: 700; }
-  h3 { font-size: 26px; font-weight: 700; }
+  h1, h2, h3, h4 { font-family: var(--display); text-wrap: balance; margin: 0; line-height: 1.15; color: var(--ink); letter-spacing: -.5px; }
+  main h2 { font-size: 30px; font-weight: 800; }
+  main h3 { font-size: 21px; font-weight: 700; }
   p { margin: 0; }
   p + p { margin-top: 10px; }
-  a { color: var(--byb-blue); }
   a:focus-visible { outline: 2px solid var(--byb-blue); outline-offset: 2px; }
   .eyebrow { font: 600 13px/1 var(--display); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
   .lede { font-size: 18px; color: var(--ink-2); max-width: 64ch; }
 
-  /* ---------- Header ---------- */
-  .hero.small { padding-block: 20px 22px; }
-  .hero { background: var(--paper); border-bottom: 1px solid var(--line); padding-block: 32px 44px; }
-  .top { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
-  .top img { height: 42px; width: auto; }
-  .top .app { margin-left: auto; font: 600 15px/1 var(--display); letter-spacing: .08em; text-transform: uppercase; text-decoration: none; color: var(--ink); border: 1px solid var(--ink); border-radius: 3px; padding: 9px 12px; }
-  .hero h1 { margin-top: 36px; font-size: clamp(44px, 7vw, 80px); font-weight: 800; text-transform: uppercase; }
-  .hero h1 span { background: linear-gradient(90deg, var(--byb-deep), var(--byb-blue)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  .hero .lede { margin-top: 18px; }
-  .audience { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 8px; }
 
   /* Labels: who a feature is for */
   .tag { display: inline-block; font: 600 12px/1 var(--display); letter-spacing: .1em; text-transform: uppercase; padding: 6px 9px; border-radius: 3px; vertical-align: middle; }
@@ -160,10 +146,6 @@
   .kb-block h2 { font-size: 30px; }
   .docs li > span { display: block; }
 
-  /* ---------- Footer ---------- */
-  footer { background: var(--paper); border-top: 1px solid var(--line); padding-block: 32px 40px; }
-  .foot { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; font-size: 15px; }
-  .foot img { height: 34px; width: auto; }
 
   /* ---------- Responsive ---------- */
   @media screen and (max-width: 960px) {
@@ -180,16 +162,24 @@
     .feat { padding: 20px 18px 22px; }
     .want li a { grid-template-columns: 1fr; gap: 0; }
     .want li a span { text-align: left; }
-    .top .app { margin-left: 0; }
   }
 
   /* ---------- Print ---------- */
   @page { size: A4; margin: 12mm; }
   @media print {
     html { zoom: 0.7; }
-    .toc, .note, .top .app { display: none; }
+    .toc, .note, .nav, #cookie-banner { display: none; }
     .doc { grid-template-columns: 1fr; }
-    .hero h1 span { background: none; color: var(--byb-deep); }
     * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     .feat, .area, .cycle, .faq details { break-inside: avoid; }
   }
+
+/* Page header in the website's style, with the audience labels of the manual */
+.kb-header .audience { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px; }
+.kb-header .sec-pill a { text-decoration: none; }
+.kb-page main ul, .kb-page main ol { padding-left: 20px; }
+.kb-page .toc ol, .kb-page .want ul, .kb-page .docs { padding-left: 0; }
+.kb-page .toc ol ol { padding-left: 12px; }
+.kb-page .wwh h4 { letter-spacing: .04em; }
+.nav-links a[aria-current="page"] { color: #fff; }
+.kb-page .wrap { max-width: 1200px; padding-inline: 5%; }

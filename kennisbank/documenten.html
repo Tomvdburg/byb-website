@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,23 +10,54 @@
   <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16x16.png">
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="kennisbank.css">
-</head>
-<body>
 
-<header class="hero">
-  <div class="wrap">
-    <div class="top">
-      <a href="../index.html"><img src="../assets/rp3/byb-logo.png" alt="Beat Your Best"></a>
-      <a class="app" href="https://my.beatyourbest.org">Naar de app →</a>
-    </div>
-    <p class="eyebrow" style="margin-top:36px"><a href="index.html" style="color:inherit;text-decoration:none">Kennisbank</a></p>
-    <h1 style="margin-top:12px">Whitepapers en documenten</h1>
+  <!-- Google Analytics (loaded after cookie consent) -->
+  <script>
+    window.bybGaId = 'G-0WB2DKKF03';
+    function bybLoadGA() {
+      if (window._gaLoaded) return;
+      window._gaLoaded = true;
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.bybGaId;
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      window.gtag = gtag;
+      gtag('js', new Date());
+      gtag('config', window.bybGaId, { anonymize_ip: true });
+    }
+    if (localStorage.getItem('byb-cookie-consent') === 'accepted') { bybLoadGA(); }
+  </script>
+</head>
+<body class="kb-page">
+<nav class="nav">
+  <a href="../index.html" class="nav-logo"><img src="../assets/images/logo.png" alt="Beat your Best"></a>
+  <button class="nav-hamburger" id="nav-hamburger" aria-label="Menu" aria-expanded="false">☰</button>
+  <div class="nav-links" id="nav-links">
+    <a href="../how-it-works.html" data-nl="Hoe het werkt" data-en="How it works">Hoe het werkt</a>
+    <a href="../how-it-works.html#analyses" data-nl="Analyses" data-en="Analyses">Analyses</a>
+    <a href="index.html" aria-current="page" data-nl="Kennisbank" data-en="Knowledge base">Kennisbank</a>
+    <a href="../pricing.html" data-nl="Abonnementen" data-en="Pricing">Abonnementen</a>
+    <a href="../about.html" data-nl="Over ons" data-en="About us">Over ons</a>
   </div>
-</header>
+  <div class="nav-controls">
+    <button class="nav-toggle-btn" id="lang-toggle"><i class="fas fa-globe" style="margin-right:4px;font-size:12px;"></i>EN</button>
+    <button class="nav-toggle-btn" id="theme-toggle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+    <a href="https://my.beatyourbest.org" class="btn-portal" data-nl="Naar de app →" data-en="Go to app →">Naar de app →</a>
+  </div>
+</nav>
+
+<div class="page-header kb-header">
+  <div class="sec-pill"><a href="index.html" style="color:inherit">Kennisbank</a></div>
+  <h1>Whitepapers en documenten</h1>
+</div>
 
 <div class="wrap kb">
 
@@ -48,11 +79,48 @@
 
 </div>
 
-<footer>
-  <div class="wrap foot">
-    <img src="../assets/rp3/byb-logo.png" alt="Beat Your Best">
-    <div>Vragen? <a href="mailto:info@beatyourbest.org">info@beatyourbest.org</a> · <a href="https://my.beatyourbest.org">my.beatyourbest.org</a></div>
+<footer class="footer">
+  <div class="footer-logo">© 2026 Dutch Digital Sport Innovation · KvK 99607174</div>
+  <div class="footer-links">
+    <a href="../privacy.html" data-nl="Privacy" data-en="Privacy">Privacy</a>
+    <a href="../terms.html" data-nl="Voorwaarden" data-en="Terms">Voorwaarden</a>
+    <a href="../cookies.html" data-nl="Cookies" data-en="Cookies">Cookies</a>
+    <a href="../about.html#contact" data-nl="Contact" data-en="Contact">Contact</a>
+    <a href="https://my.beatyourbest.org">my.beatyourbest.org</a>
   </div>
 </footer>
+<script src="../main.js"></script>
+<!-- Cookie Consent Banner -->
+<div id="cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;z-index:10000;background:var(--bg-nav);color:#fff;padding:14px 20px;box-shadow:0 -4px 20px rgba(0,0,0,0.3);border-top:1px solid rgba(255,255,255,0.1);">
+  <div style="max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
+    <div style="flex:1;min-width:200px;font-size:0.85rem;line-height:1.5;">
+      <span data-nl="We gebruiken cookies om het gebruik van de site te analyseren en te verbeteren." data-en="We use cookies to analyze and improve the site experience." id="cookie-text">We gebruiken cookies om het gebruik van de site te analyseren en te verbeteren.</span>
+      <a href="../privacy.html" style="color:rgba(255,255,255,0.7);text-decoration:underline;margin-left:4px;" data-nl="Privacybeleid" data-en="Privacy policy" id="cookie-link">Privacybeleid</a>
+    </div>
+    <div style="display:flex;gap:8px;flex-shrink:0;">
+      <button onclick="bybCookieConsent('declined')" style="padding:6px 16px;border-radius:6px;font-size:0.8rem;font-weight:600;cursor:pointer;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.2);color:rgba(255,255,255,0.8);" data-nl="Weigeren" data-en="Decline" id="cookie-decline">Weigeren</button>
+      <button onclick="bybCookieConsent('accepted')" style="padding:6px 16px;border-radius:6px;font-size:0.8rem;font-weight:600;cursor:pointer;background:#089ba6;border:none;color:#fff;" data-nl="Accepteren" data-en="Accept" id="cookie-accept">Accepteren</button>
+    </div>
+  </div>
+</div>
+<script>
+(function() {
+  if (!localStorage.getItem('byb-cookie-consent')) {
+    document.getElementById('cookie-banner').style.display = 'block';
+  }
+  var lang = document.documentElement.getAttribute('data-lang') || localStorage.getItem('byb-lang') || 'nl';
+  if (lang === 'en') {
+    ['cookie-text','cookie-link','cookie-decline','cookie-accept'].forEach(function(id) {
+      var el = document.getElementById(id);
+      if (el && el.dataset.en) el.textContent = el.dataset.en;
+    });
+  }
+})();
+function bybCookieConsent(choice) {
+  localStorage.setItem('byb-cookie-consent', choice);
+  document.getElementById('cookie-banner').style.display = 'none';
+  if (choice === 'accepted') bybLoadGA();
+}
+</script>
 </body>
 </html>
