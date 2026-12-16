@@ -1,0 +1,7 @@
+/kennisbank/instructiedocumenten.html  /knowledgebase/instruction-documents.html  301
+/kennisbank/instructiedocumenten       /knowledgebase/instruction-documents.html  301
+/kennisbank/inzichten-en-onderzoek.html  /knowledgebase/insights-and-research.html  301
+/kennisbank/inzichten-en-onderzoek       /knowledgebase/insights-and-research.html  301
+/kennisbank/documenten/*  /knowledgebase/documents/:splat  301
+/kennisbank/*             /knowledgebase/:splat           301
+/kennisbank               /knowledgebase/                 301
