@@ -152,6 +152,14 @@
   .docs a { font-weight: 600; }
   .docs span { font-size: 14px; color: var(--muted); }
 
+  /* ---------- Knowledge-base level pages ---------- */
+  .kb { display: grid; gap: 44px; padding-block: 44px 80px; }
+  .kb-sections a.area { color: var(--ink); text-decoration: none; }
+  .kb-sections a.area:hover, .kb-sections a.area:focus-visible { border-color: var(--byb-blue); }
+  .kb-block { display: grid; gap: 18px; }
+  .kb-block h2 { font-size: 30px; }
+  .docs li > span { display: block; }
+
   /* ---------- Footer ---------- */
   footer { background: var(--paper); border-top: 1px solid var(--line); padding-block: 32px 40px; }
   .foot { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; font-size: 15px; }
