@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="nl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Draft knowledge base: kept out of search engines until approved -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>Crewcoach · Kennisbank · Beat Your Best</title>
+  <link rel="icon" type="image/x-icon" href="../assets/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="kennisbank.css">
+
+  <!-- Google Analytics (loaded after cookie consent) -->
+  <script>
+    window.bybGaId = 'G-0WB2DKKF03';
+    function bybLoadGA() {
+      if (window._gaLoaded) return;
+      window._gaLoaded = true;
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.bybGaId;
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      window.gtag = gtag;
+      gtag('js', new Date());
+      gtag('config', window.bybGaId, { anonymize_ip: true });
+    }
+    if (localStorage.getItem('byb-cookie-consent') === 'accepted') { bybLoadGA(); }
+  </script>
+</head>
+<body class="kb-page">
+<nav class="nav">
+  <a href="../index.html" class="nav-logo"><img src="../assets/images/logo.png" alt="Beat your Best"></a>
+  <button class="nav-hamburger" id="nav-hamburger" aria-label="Menu" aria-expanded="false">☰</button>
+  <div class="nav-links" id="nav-links">
+    <a href="../how-it-works.html" data-nl="Hoe het werkt" data-en="How it works">Hoe het werkt</a>
+    <a href="../how-it-works.html#analyses" data-nl="Analyses" data-en="Analyses">Analyses</a>
+    <a href="index.html" aria-current="page" data-nl="Kennisbank" data-en="Knowledge base">Kennisbank</a>
+    <a href="../pricing.html" data-nl="Abonnementen" data-en="Pricing">Abonnementen</a>
+    <a href="../about.html" data-nl="Over ons" data-en="About us">Over ons</a>
+  </div>
+  <div class="nav-controls">
+    <button class="nav-toggle-btn" id="lang-toggle"><i class="fas fa-globe" style="margin-right:4px;font-size:12px;"></i>EN</button>
+    <button class="nav-toggle-btn" id="theme-toggle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+    <a href="https://my.beatyourbest.org" class="btn-portal" data-nl="Naar de app →" data-en="Go to app →">Naar de app →</a>
+  </div>
+</nav>
+
+<div class="page-header kb-header">
+  <div class="sec-pill"><a href="index.html" style="color:inherit">Kennisbank</a> › <a href="handleiding.html" style="color:inherit">Handleiding</a></div>
+  <h1>Handleiding</h1>
+</div>
+
+<div class="wrap doc">
+
+  <nav class="toc" aria-label="Inhoud">
+    <details open>
+      <summary>Inhoud</summary>
+      <ol>
+        <li><a href="handleiding.html">Overzicht</a>
+          <ol>
+            <li><a href="handleiding.html#waarom">Waarom Beat Your Best</a></li>
+            <li><a href="handleiding.html#kaart">De app in één beeld</a></li>
+            <li><a href="handleiding.html#ik-wil">Ik wil…</a></li>
+          </ol>
+        </li>
+        <li><a href="aan-de-slag.html">1. Aan de slag</a>
+          <ol>
+            <li><a href="aan-de-slag.html#account">Account en proefmaand</a></li>
+            <li><a href="aan-de-slag.html#koppelen">RP3 koppelen</a></li>
+            <li><a href="aan-de-slag.html#automatisch">Wat er vanzelf gebeurt</a></li>
+            <li><a href="aan-de-slag.html#dashboard">Het dashboard</a></li>
+          </ol>
+        </li>
+        <li><a href="zelfcoach.html">2. Zelfcoach</a>
+          <ol>
+            <li><a href="zelfcoach.html#zc-overzicht">Overzicht</a></li>
+            <li><a href="zelfcoach.html#zc-workouts">Mijn workouts</a></li>
+            <li><a href="zelfcoach.html#zc-rapporten">Mijn rapporten</a></li>
+            <li><a href="zelfcoach.html#zc-opdrachten">Mijn opdrachten</a></li>
+            <li><a href="zelfcoach.html#zc-voortgang">Voortgang</a></li>
+            <li><a href="zelfcoach.html#zc-coaching">Coaching</a></li>
+            <li><a href="zelfcoach.html#zc-trainingsplan">Trainingsplan</a></li>
+          </ol>
+        </li>
+        <li><a href="rapporten.html">3. De rapporten</a>
+          <ol>
+            <li><a href="rapporten.html#rap-samenhang">Hoe ze samenhangen</a></li>
+            <li><a href="rapporten.html#rap-steady">Steady State</a></li>
+            <li><a href="rapporten.html#rap-lang">Interval Lang</a></li>
+            <li><a href="rapporten.html#rap-kort">Interval Kort</a></li>
+            <li><a href="rapporten.html#rap-ergotest">Ergotest</a></li>
+            <li><a href="rapporten.html#rap-overig">Overig</a></li>
+          </ol>
+        </li>
+        <li><a href="profiel-en-progressie.html">4. Profiel en progressie</a>
+          <ol>
+            <li><a href="profiel-en-progressie.html#prof-concept">Wat een profiel is</a></li>
+            <li><a href="profiel-en-progressie.html#prof-ep">Energetisch profiel</a></li>
+            <li><a href="profiel-en-progressie.html#prof-uitsluiten">Workout uitsluiten</a></li>
+            <li><a href="profiel-en-progressie.html#prof-progressie">Progressierapport</a></li>
+            <li><a href="profiel-en-progressie.html#prof-ouder">Oudere workouts</a></li>
+          </ol>
+        </li>
+        <li><a href="#">5. Crewcoach</a>
+          <ol>
+            <li><a href="#cc-waarom">Waarom Crewcoach</a></li>
+            <li><a href="#cc-crew">Crew aanmaken</a></li>
+            <li><a href="#cc-leden">Roeiers toevoegen</a></li>
+            <li><a href="#cc-overzicht">Overzicht</a></li>
+            <li><a href="#cc-ploeg">Ploeg</a></li>
+            <li><a href="#cc-roeier">Coaching per roeier</a></li>
+            <li><a href="#cc-training">Training en opdrachten</a></li>
+            <li><a href="#cc-workouts">Workouts en rapporten</a></li>
+            <li><a href="#cc-boot">Boot</a></li>
+          </ol>
+        </li>
+        <li><a href="clubbeheer.html">6. Clubbeheer</a></li>
+        <li><a href="account-en-instellingen.html">7. Account en instellingen</a>
+          <ol>
+            <li><a href="account-en-instellingen.html#abonnement">Abonnement en codes</a></li>
+            <li><a href="account-en-instellingen.html#voorkeuren">Voorkeuren</a></li>
+            <li><a href="account-en-instellingen.html#telefoon">Op je telefoon</a></li>
+          </ol>
+        </li>
+        <li><a href="veelgestelde-vragen.html">8. Veelgestelde vragen</a></li>
+        <li><a href="begrippen.html">9. Begrippen</a></li>
+      </ol>
+    </details>
+  </nav>
+
+  <main>
+
+    <!-- ================================================= -->
+    <!-- 5. CREWCOACH                                       -->
+    <!-- ================================================= -->
+    <section class="chap" id="crewcoach">
+      <div class="chap-head">
+        <span class="num">05</span>
+        <h2>Crewcoach</h2>
+        <p class="lede">Voor coaches van één of meer ploegen. Je ziet de analyses van al je roeiers bij elkaar, zet opdrachten uit en stelt de boot samen. Crewcoach verschijnt in het menu als je een coachabonnement hebt.</p>
+      </div>
+
+      <article class="feat" id="cc-waarom">
+        <div class="feat-head">
+          <div class="tags"><span class="tag coach">Coach</span><span class="tag sub">Coachabonnement</span></div>
+          <h3>Waarom Crewcoach</h3>
+        </div>
+        <div class="wwh">
+          <div class="why"><h4>Waarom</h4><p>De rapporten van je roeiers worden automatisch gemaakt. Crewcoach zet ze naast elkaar, zodat je ziet waar de ploeg staat, hoe ze traint en bij wie je coaching nu het meest oplevert.</p></div>
+          <div class="what"><h4>Wat kun je ermee</h4>
+            <ul>
+              <li>Je crews in één overzicht, met markeringen bij de roeiers die je nu het best kunt helpen.</li>
+              <li>Per crew vier tabbladen: <b>Overzicht</b>, <b>Ploeg</b>, <b>Training</b> en <b>Boot</b>.</li>
+              <li>Gearchiveerde crews terugzetten.</li>
+            </ul>
+          </div>
+        </div>
+        <figure class="ph"><span>Crewcoach-dashboard met crewkaarten en markeringen.</span></figure>
+      </article>
+
+      <article class="feat" id="cc-crew">
+        <div class="feat-head">
+          <div class="tags"><span class="tag coach">Coach</span></div>
+          <h3>Een crew aanmaken</h3>
+          <p class="where">Crewcoach › <b>Nieuwe crew aanmaken</b></p>
+        </div>
+        <div class="wwh">
+          <div class="how"><h4>Hoe</h4><ol><li>Ga naar Crewcoach en klik op <b>Nieuwe crew aanmaken</b>.</li><li>Geef de crew een naam en sla op.</li><li>Voeg roeiers toe (zie hieronder).</li></ol></div>
+        </div>
+      </article>
+
+      <article class="feat" id="cc-leden">
+        <div class="feat-head">
+          <div class="tags"><span class="tag coach">Coach</span></div>
+          <h3>Roeiers toevoegen</h3>
+          <p class="where">Crew › Ploeg › <b>Importeer van RP3</b> · <b>C2 roeier toevoegen</b></p>
+        </div>
+        <div class="wwh">
+          <div class="why"><h4>Waarom</h4><p>Hoe meer roeiers in je crew, hoe beter je ploeg te vergelijken is. Roeiers met een eigen Beat Your Best-account worden automatisch geanalyseerd.</p></div>
+          <div class="what"><h4>Wat kun je ermee</h4>
+            <ul>
+              <li><b>Importeer van RP3:</b> haal de leden van je RP3-crew in één keer binnen.</li>
+              <li><b>C2 roeier toevoegen:</b> voeg een roeier handmatig toe.</li>
+              <li>Roeiers die je toevoegt krijgen een uitnodiging, die ze op hun dashboard accepteren.</li>
+            </ul>
+          </div>
+          <div class="how"><h4>Hoe</h4><p>Open je crew, ga naar het tabblad <b>Ploeg</b> en kies een van de twee knoppen.</p></div>
+        </div>
+        <figure class="ph"><span>Tabblad Ploeg met de knoppen "Importeer van RP3" en "C2 roeier toevoegen".</span></figure>
+        <div class="note">Graag checken: krijgt een roeier die je via RP3 importeert altijd een uitnodiging, of alleen als hij al een BYB-account heeft?</div>
+      </article>
+
+      <article class="feat" id="cc-overzicht">
+        <div class="feat-head">
+          <div class="tags"><span class="tag coach">Coach</span></div>
+          <h3>Overzicht</h3>
+          <p class="where">Crew › <b>Overzicht</b></p>
+        </div>
+        <div class="wwh">
+          <div class="what"><h4>Wat zie je</h4>
+            <ul>
+              <li><b>Waar staat de ploeg?</b></li>
+              <li><b>Hoe traint de ploeg?</b></li>
+              <li><b>Wie vraagt aandacht?</b></li>
+              <li>De laatste rapporten van de crew, en snelle acties.</li>
+            </ul>
+          </div>
+          <div class="how"><h4>Hoe</h4><p>Begin hier na elk trainingsweekend, en klik door naar de roeiers bij <b>Wie vraagt aandacht?</b></p></div>
+        </div>
+        <figure class="ph"><span>Crew-overzicht met de drie vragen.</span></figure>
+      </article>
+
+      <article class="feat" id="cc-ploeg">
+        <div class="feat-head">
+          <div class="tags"><span class="tag coach">Coach</span></div>
+          <h3>Ploeg</h3>
+          <p class="where">Crew › <b>Ploeg</b></p>
+        </div>
+        <div class="wwh">
+          <div class="why"><h4>Waarom</h4><p>Hier vergelijk je je roeiers met elkaar en zie je patronen in de hele ploeg.</p></div>
+          <div class="what"><h4>Wat kun je ermee</h4>
+            <ul>
+              <li>Ledentabel: profiel, trend, voorkeurskant en laatste activiteit. Kies een periode van 2 tot 12 weken.</li>
+              <li><b>Heeft de training zin?</b></li>
+              <li><b>Ploegcoaching patronen</b>: het kwaliteit-vermoeidheidspatroon van de ploeg.</li>
+              <li><b>Technische verschuiving</b> en <b>EP Constante Check</b>.</li>
+              <li><b>Consistency Challenge Leaderboard</b>.</li>
+              <li><b>EP Matrix</b>, <b>Norwegian 4×4</b> en <b>Crew Force Curve Analyse</b>.</li>
+              <li>Coaches: een andere coach uitnodigen per e-mail, een coach verwijderen, of zelf de crew verlaten.</li>
+            </ul>
+          </div>
+          <div class="how"><h4>Hoe</h4><p>Klap de blokken open die je nodig hebt. Het i-icoon geeft een woordenlijst van de maten.</p></div>
+        </div>
+        <figure class="ph"><span>Ledentabel van de ploeg.</span></figure>
+        <figure class="ph"><span>EP Matrix of Crew Force Curve Analyse.</span></figure>
+        <div class="todo-text">Per blok één zin "waarom/wat zie je" (Heeft de training zin?, Technische verschuiving, EP Constante Check, EP Matrix, Norwegian 4×4). Dit is BYB-analyse-inhoud; graag jouw tekst.</div>
+      </article>
+
+      <article class="feat" id="cc-roeier">
+        <div class="feat-head">
+          <div class="tags"><span class="tag coach">Coach</span></div>
+          <h3>Coaching per roeier</h3>
+          <p class="where">Crew › Ploeg › roeier › <b>Coaching voor deze roeier</b></p>
+        </div>
+        <div class="wwh">
+          <div class="why"><h4>Waarom</h4><p>Je ziet dezelfde coaching als je roeier in Zelfcoach ziet, zodat jullie over hetzelfde praten.</p></div>
+          <div class="what"><h4>Wat zie je</h4><p>Profiel, bevindingen, progressie en advies van die ene roeier.</p></div>
+          <div class="how"><h4>Hoe</h4><p>Klik in de ledentabel op een roeier en kies <b>Coaching voor deze roeier</b>. Vanuit een rapport kom je met de terugknop weer bij je crew.</p></div>
+        </div>
+      </article>
+
+      <article class="feat" id="cc-training">
+        <div class="feat-head">
+          <div class="tags"><span class="tag coach">Coach</span></div>
+          <h3>Training en opdrachten</h3>
+          <p class="where">Crew › <b>Training</b> › Volume · Deze week · Plan</p>
+        </div>
+        <div class="wwh">
+          <div class="why"><h4>Waarom</h4><p>Van seizoensplan naar weekopdracht, en terug: zie je of de ploeg doet wat er gepland is?</p></div>
+          <div class="what"><h4>Wat kun je ermee</h4>
+            <ul>
+              <li><b>Volume:</b> hoeveel de ploeg traint.</li>
+              <li><b>Deze week:</b> wie aan de opdrachten voldoet, en welke opdrachten nog openstaan.</li>
+              <li><b>Plan:</b> wedstrijden, een seizoensplanning, trainingssjablonen en fases. Uit het plan maak je in één keer opdrachten.</li>
+              <li>Een opdracht aanmaken en <b>delen via WhatsApp</b>. Beat Your Best maakt het bericht; jij plakt het in de groep van je ploeg.</li>
+              <li>Beat Your Best koppelt de workouts van je roeiers zelf aan de opdrachten.</li>
+            </ul>
+          </div>
+          <div class="how"><h4>Hoe</h4><p>Bij Plan staat een uitleg <b>Hoe werkt de planning?</b>. Gebruik <b>Opdrachten genereren uit plan</b> om de opdrachten voor een periode klaar te zetten.</p></div>
+        </div>
+        <figure class="ph"><span>Training › Plan met de seizoensplanning.</span></figure>
+        <figure class="ph"><span>Een opdracht met de knop Delen via WhatsApp.</span></figure>
+      </article>
+
+      <article class="feat" id="cc-workouts">
+        <div class="feat-head">
+          <div class="tags"><span class="tag coach">Coach</span></div>
+          <h3>Workouts en rapporten</h3>
+          <p class="where">Crew › Training › <b>Workouts &amp; rapporten</b></p>
+        </div>
+        <div class="wwh">
+          <div class="why"><h4>Waarom</h4><p>Hier breng je de hele ploeg in beeld, ook roeiers die je via RP3 volgt.</p></div>
+          <div class="what"><h4>Wat kun je ermee</h4>
+            <ul>
+              <li>De workouts van al je leden, met filters.</li>
+              <li>Een rapport maken voor een roeier. Dat rapport ziet de roeier ook in zijn eigen Zelfcoach.</li>
+              <li>De analyses van roeiers met een account in één keer bijwerken.</li>
+              <li><b>Analyseer non-BYB gebruikers:</b> de laatste vijf workouts van roeiers die je via RP3 volgt.</li>
+              <li><b>Uitnodigen via WhatsApp:</b> roeiers uitnodigen om een eigen account te maken.</li>
+            </ul>
+          </div>
+          <div class="how"><h4>Hoe</h4><p>Open je crew › Training › Workouts &amp; rapporten. De analyses lopen op de achtergrond; je ziet ze daarna in Ploeg en Overzicht.</p></div>
+        </div>
+        <figure class="ph"><span>Workouts &amp; rapporten met de knoppen voor batch-analyse en uitnodigen.</span></figure>
+      </article>
+
+      <article class="feat" id="cc-boot">
+        <div class="feat-head">
+          <div class="tags"><span class="tag coach">Coach</span></div>
+          <h3>Boot: opstelling en logboek</h3>
+          <p class="where">Crew › <b>Boot</b> › Opstelling · Bootlogboek</p>
+        </div>
+        <div class="wwh">
+          <div class="why"><h4>Waarom</h4><p>De erg zegt veel over iedere roeier apart. In de boot gaat het erom wie bij wie past.</p></div>
+          <div class="what"><h4>Wat kun je ermee</h4>
+            <ul>
+              <li><b>Opstelling:</b> kies een boottype en laat Beat Your Best een opstelling voorstellen.</li>
+              <li><b>Bootlogboek:</b> houd bij wat je op het water hebt gedaan (oefeningen, afstand, bemanning, omstandigheden en notities), naast de ergodata.</li>
+            </ul>
+          </div>
+          <div class="how"><h4>Hoe</h4><p>Open je crew › Boot. Kies het boottype en de roeiers.</p></div>
+        </div>
+        <figure class="ph"><span>Opstelling met een voorgestelde bemanning.</span></figure>
+        <div class="todo-text">Eén zin over waar de opstelling op gebaseerd is. Dit is analyse-inhoud; graag jouw tekst.</div>
+      </article>
+
+      <div class="note">Niet opgenomen: de crew-tabbladen Coaching, Rankings en QFC-patronen (alleen via URL bereikbaar), en de losse opdrachtenlijst voor coaches (niet gelinkt). Zijn die nog actueel?</div>
+    </section>
+
+  </main>
+</div>
+
+<footer class="footer">
+  <div class="footer-logo">© 2026 Dutch Digital Sport Innovation · KvK 99607174</div>
+  <div class="footer-links">
+    <a href="../privacy.html" data-nl="Privacy" data-en="Privacy">Privacy</a>
+    <a href="../terms.html" data-nl="Voorwaarden" data-en="Terms">Voorwaarden</a>
+    <a href="../cookies.html" data-nl="Cookies" data-en="Cookies">Cookies</a>
+    <a href="../about.html#contact" data-nl="Contact" data-en="Contact">Contact</a>
+    <a href="https://my.beatyourbest.org">my.beatyourbest.org</a>
+  </div>
+</footer>
+<script src="../main.js"></script>
+<!-- Cookie Consent Banner -->
+<div id="cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;z-index:10000;background:var(--bg-nav);color:#fff;padding:14px 20px;box-shadow:0 -4px 20px rgba(0,0,0,0.3);border-top:1px solid rgba(255,255,255,0.1);">
+  <div style="max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
+    <div style="flex:1;min-width:200px;font-size:0.85rem;line-height:1.5;">
+      <span data-nl="We gebruiken cookies om het gebruik van de site te analyseren en te verbeteren." data-en="We use cookies to analyze and improve the site experience." id="cookie-text">We gebruiken cookies om het gebruik van de site te analyseren en te verbeteren.</span>
+      <a href="../privacy.html" style="color:rgba(255,255,255,0.7);text-decoration:underline;margin-left:4px;" data-nl="Privacybeleid" data-en="Privacy policy" id="cookie-link">Privacybeleid</a>
+    </div>
+    <div style="display:flex;gap:8px;flex-shrink:0;">
+      <button onclick="bybCookieConsent('declined')" style="padding:6px 16px;border-radius:6px;font-size:0.8rem;font-weight:600;cursor:pointer;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.2);color:rgba(255,255,255,0.8);" data-nl="Weigeren" data-en="Decline" id="cookie-decline">Weigeren</button>
+      <button onclick="bybCookieConsent('accepted')" style="padding:6px 16px;border-radius:6px;font-size:0.8rem;font-weight:600;cursor:pointer;background:#089ba6;border:none;color:#fff;" data-nl="Accepteren" data-en="Accept" id="cookie-accept">Accepteren</button>
+    </div>
+  </div>
+</div>
+<script>
+(function() {
+  if (!localStorage.getItem('byb-cookie-consent')) {
+    document.getElementById('cookie-banner').style.display = 'block';
+  }
+  var lang = document.documentElement.getAttribute('data-lang') || localStorage.getItem('byb-lang') || 'nl';
+  if (lang === 'en') {
+    ['cookie-text','cookie-link','cookie-decline','cookie-accept'].forEach(function(id) {
+      var el = document.getElementById(id);
+      if (el && el.dataset.en) el.textContent = el.dataset.en;
+    });
+  }
+})();
+function bybCookieConsent(choice) {
+  localStorage.setItem('byb-cookie-consent', choice);
+  document.getElementById('cookie-banner').style.display = 'none';
+  if (choice === 'accepted') bybLoadGA();
+}
+</script>
+</body>
+</html>
